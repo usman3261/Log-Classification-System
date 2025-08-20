@@ -55,3 +55,7 @@ Successfully demonstrated the model’s ability to handle new log messages.
 # Classification Report
 
 ![alt text](image.png)
+
+ ### Model Evaluation
+On a custom test set of 11 log samples, the model correctly predicted **9 out of 11** cases (~82% accuracy).  
+
